@@ -27,9 +27,10 @@ Follow these steps to set up and run BigQuery Release Pulse locally.
 
 ### 1. Clone/Download the Repository
 ```bash
-git clone <your-repository-url>
-cd newproj
+git clone https://github.com/RashmikaMadaela/bigquery-release-pulse.git
+cd bigquery-release-pulse
 ```
+
 
 ### 2. Set Up Virtual Environment
 Create a clean Python virtual environment:
